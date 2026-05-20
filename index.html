@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Redes Alámbricas</title>
+
+<style>
+
+body{
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #eef7ff;
+    color: #1e3a5f;
+}
+
+/* INICIO */
+
+.inicio{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+
+    background: linear-gradient(
+    135deg,
+    #93c5fd,
+    #60a5fa,
+    #3b82f6,
+    #2563eb
+    );
+}
+
+.inicio h1{
+    font-size: 90px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.inicio p{
+    width: 80%;
+    font-size: 24px;
+    color: white;
+    line-height: 1.8;
+}
+
+/* BOTONES */
+
+.botones{
+    margin-top: 40px;
+}
+
+.botones a{
+    display: block;
+    margin: 15px;
+    padding: 16px 35px;
+    background-color: white;
+    color: #1d4ed8;
+    text-decoration: none;
+    border-radius: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+    width: 320px;
+    text-align: center;
+}
+
+.botones a:hover{
+    background-color: #bfdbfe;
+    transform: scale(1.05);
+}
+
+/* APARTADOS */
+
+.apartado{
+    display: none;
+    min-height: 100vh;
+    padding: 70px;
+}
+
+.apartado:target{
+    display: block;
+}
+
+#quees{
+    background-color: #f0f9ff;
+}
+
+#construccion{
+    background-color: #e0f2fe;
+}
+
+#requerimientos{
+    background-color: #f0f9ff;
+}
+
+#seguridad{
+    background-color: #e0f2fe;
+}
+
+#tips{
+    background-color: #f0f9ff;
+}
+
+/* TITULOS */
+
+h2{
+    font-size: 60px;
+    color: #2563eb;
+    margin-bottom: 20px;
+}
+
+h3{
+    color: #0f4c81;
+    margin-top: 25px;
+}
+
+/* TEXTO */
+
+p{
+    font-size: 21px;
+    line-height: 1.6;
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+ul{
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+/* CAJAS */
+
+.caja{
+    background-color: white;
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 25px;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+/* IMÁGENES */
+
+.imagenes{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.imagenes img{
+    width: 28%;
+    max-width: 220px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* BOTÓN */
+
+.volver{
+    margin-top: 40px;
+}
+
+.volver a{
+    text-decoration: none;
+    background-color: #2563eb;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- INICIO -->
+
+<div class="inicio">
+
+    <h1>Redes Alámbricas</h1>
+
+    <p>
+        Las redes alámbricas permiten conectar dispositivos
+        mediante cables físicos para compartir información,
+        internet y recursos de manera rápida, segura y estable.
+        Son utilizadas en hogares, empresas, oficinas y escuelas
+        debido a su eficiencia y rendimiento.
+    </p>
+
+    <div class="botones">
+
+        <a href="#quees">¿Qué son?</a>
+
+        <a href="#construccion">Construcción</a>
+
+        <a href="#requerimientos">Requerimientos técnicos</a>
+
+        <a href="#seguridad">Seguridad</a>
+
+        <a href="#tips">Tips y mantenimiento</a>
+
+    </div>
+
+</div>
+
+<!-- APARTADO 1 -->
+
+<section class="apartado" id="quees">
+
+    <h2>¿Qué son las redes alámbricas?</h2>
+
+    <p>
+        Las redes alámbricas son sistemas de comunicación
+        que utilizan cables físicos para transmitir datos
+        entre computadoras y otros dispositivos electrónicos.
+    </p>
+
+    <p>
+        Estas redes permiten compartir internet,
+        impresoras, archivos y distintos recursos
+        de manera rápida y segura.
+    </p>
+
+    <p>
+        Son consideradas una de las formas más confiables
+        de conexión debido a que ofrecen estabilidad
+        y menor interferencia externa.
+    </p>
+
+    <p>
+        Actualmente son utilizadas en empresas,
+        hospitales, oficinas, escuelas y hogares
+        debido a su velocidad y eficiencia.
+    </p>
+
+    <p>
+        Además, pueden soportar grandes cantidades
+        de tráfico de datos sin perder rendimiento
+        fácilmente.
+    </p>
+
+    <div class="caja">
+
+        <h3>Características principales</h3>
+
+        <ul>
+            <li>Alta velocidad.</li>
+            <li>Conexión estable.</li>
+            <li>Mayor seguridad.</li>
+            <li>Menor interferencia.</li>
+            <li>Buen rendimiento.</li>
+            <li>Mayor confiabilidad.</li>
+        </ul>
+
+    </div>
+
+    <div class="caja">
+
+        <h3>Tipos de cables</h3>
+
+        <ul>
+            <li>Cable Ethernet Cat5e.</li>
+            <li>Cable Ethernet Cat6.</li>
+            <li>Fibra óptica.</li>
+            <li>Cable coaxial.</li>
+        </ul>
+
+    </div>
+
+    <div class="volver">
+        <a href="#">Volver al inicio</a>
+    </div>
+
+</section>
+
+<!-- APARTADO 2 -->
+
+<section class="apartado" id="construccion">
+
+    <h2>¿Cómo se construyen?</h2>
+
+    <p>
+        Para construir una red alámbrica es necesario
+        planificar correctamente la distribución
+        del cableado y los dispositivos.
+    </p>
+
+    <p>
+        Una buena instalación mejora la velocidad,
+        organización y funcionamiento general de la red.
+    </p>
+
+    <p>
+        Antes de instalar una red es importante
+        realizar un diseño que permita organizar
+        correctamente todos los equipos.
+    </p>
+
+    <p>
+        El cableado estructurado ayuda a mantener
+        una instalación limpia y sencilla de reparar
+        en caso de fallas.
+    </p>
+
+    <p>
+        También es recomendable utilizar canaletas
+        y etiquetas para identificar fácilmente
+        cada conexión.
+    </p>
+
+    <div class="caja">
+
+        <h3>Pasos principales</h3>
+
+        <ul>
+            <li>Diseñar la red.</li>
+            <li>Instalar cables.</li>
+            <li>Conectar switches.</li>
+            <li>Configurar IP.</li>
+            <li>Realizar pruebas.</li>
+            <li>Verificar conexiones.</li>
+        </ul>
+
+    </div>
+
+    <div class="caja">
+
+        <h3>Dispositivos importantes</h3>
+
+        <ul>
+            <li>Router.</li>
+            <li>Switch.</li>
+            <li>Servidor.</li>
+            <li>Tarjetas de red.</li>
+            <li>Conectores RJ45.</li>
+        </ul>
+
+    </div>
+
+    <div class="imagenes">
+
+
+        <img src="arleth1.jpeg">
+        <img src="maria1.jpeg">
+        <img src="fati1.jpeg">
+         <img src="arleth2.jpeg">
+        <img src="maria2.jpeg">
+        <img src="fati2.jpeg">
+         <img src="concentrador2.jpeg">
+        <video controls width="500">
+
+    <source src="construir.mp4" type="video/mp4">
+
+</video>
+
+    </div>
+
+<div class="volver">
+<a href="#">Volver al inicio</a>
+</div>
+
+</section>
+
+<!-- APARTADO 3 -->
+<section class="apartado" id="requerimientos">
+
+
+<h2>Requerimientos técnicos</h2>
+
+    <p>
+        Las redes alámbricas necesitan equipos
+        y herramientas específicas para funcionar
+        correctamente.
+    </p>
+
+    <p>
+        La calidad del cableado influye directamente
+        en la velocidad y estabilidad de la conexión.
+    </p>
+
+    <p>
+        Los requerimientos técnicos dependen
+        del tamaño de la red y la cantidad
+        de dispositivos conectados.
+    </p>
+
+    <p>
+        En redes más grandes se necesitan servidores,
+        switches avanzados y programas de monitoreo
+        para controlar el tráfico de datos.
+    </p>
+
+    <p>
+        También es importante verificar que todos
+        los dispositivos sean compatibles entre sí.
+    </p>
+
+    <div class="caja">
+
+        <h3>Materiales necesarios</h3>
+
+        <ul>
+            <li>Cables Ethernet.</li>
+            <li>Conectores RJ45.</li>
+            <li>Switches.</li>
+            <li>Router.</li>
+            <li>Servidor.</li>
+            <li>Canaletas.</li>
+        </ul>
+
+    </div>
+
+    <div class="caja">
+
+        <h3>Herramientas utilizadas</h3>
+
+        <ul>
+            <li>Ponchadora.</li>
+            <li>Probador de red.</li>
+            <li>Pinzas.</li>
+            <li>Software de monitoreo.</li>
+        </ul>
+
+    </div>
+
+    <div class="imagenes">
+
+        <img src="swich.jpeg">
+        <img src="router.jpeg">
+        <img src="rj45.jpeg">
+         <img src="cables.jpeg">
+        <img src="concentrador.jpeg">
+        <img src="canaletas.jpeg">
+        <img src="pinzas.jpeg">
+        
+    </div>
+
+    <div class="volver">
+        <a href="#">Volver al inicio</a>
+    </div>
+
+</section>
+
+<!-- APARTADO 4 -->
+
+<section class="apartado" id="seguridad">
+
+    <h2>Aspectos de seguridad</h2>
+
+    <p>
+        La seguridad en una red alámbrica protege
+        la información y evita accesos no autorizados.
+    </p>
+
+    <p>
+        Mantener actualizado el sistema ayuda
+        a prevenir virus y ataques informáticos.
+    </p>
+
+    <p>
+        La seguridad informática también ayuda
+        a proteger la privacidad de los usuarios
+        y la información almacenada.
+    </p>
+
+    <p>
+        Una mala configuración puede provocar
+        robo de datos o fallas en la conexión.
+    </p>
+
+    <p>
+        Por esta razón es importante utilizar
+        medidas de protección y realizar revisiones
+        frecuentes del sistema.
+    </p>
+
+    <div class="caja">
+
+        <h3>Medidas de protección</h3>
+
+        <ul>
+            <li>Usar contraseñas seguras.</li>
+            <li>Actualizar software.</li>
+            <li>Instalar antivirus.</li>
+            <li>Configurar firewall.</li>
+            <li>Restringir accesos.</li>
+            <li>Realizar respaldos.</li>
+        </ul>
+
+    </div>
+
+    <div class="caja">
+
+        <h3>Riesgos comunes</h3>
+
+        <ul>
+            <li>Virus.</li>
+            <li>Robo de información.</li>
+            <li>Daño físico.</li>
+            <li>Accesos ilegales.</li>
+        </ul>
+
+    </div>
+
+    <div class="volver">
+        <a href="#">Volver al inicio</a>
+    </div>
+
+</section>
+
+<!-- APARTADO 5 -->
+
+<section class="apartado" id="tips"> 
+
+    <h2>Tips y mantenimiento</h2>
+
+    <p>
+        El mantenimiento constante permite mejorar
+        la velocidad y estabilidad de la red.
+    </p>
+
+    <p>
+        Revisar periódicamente los cables ayuda
+        a detectar problemas rápidamente.
+    </p>
+
+    <p>
+        Una red organizada facilita el trabajo
+        y evita errores de conexión.
+    </p>
+
+    <p>
+        Realizar mantenimiento frecuente ayuda
+        a prevenir fallas mayores y mejora
+        el rendimiento general.
+    </p>
+
+    <p>
+        También es recomendable monitorear
+        el tráfico de datos y el estado
+        de los dispositivos conectados.
+    </p>
+
+    <div class="caja">
+
+        <h3>Consejos importantes</h3>
+
+        <ul>
+            <li>Revisar cables constantemente.</li>
+            <li>No doblar cables.</li>
+            <li>Etiquetar conexiones.</li>
+            <li>No saturar la red.</li>
+            <li>Usar equipos modernos.</li>
+            <li>Monitorear el tráfico.</li>
+        </ul>
+
+    </div>
+
+    <div class="caja">
+
+        <h3>Beneficios</h3>
+
+        <ul>
+            <li>Mayor velocidad.</li>
+            <li>Mejor estabilidad.</li>
+            <li>Menos errores.</li>
+            <li>Mayor seguridad.</li>
+            <li>Mejor rendimiento.</li>
+        </ul>
+        
+        </div>
+        
+         <br>
+        
+        
+        <div>
+        
+        <div style="text-align:center;"> 
+    <video controls width="500">
+
+    <source src="tips.mp4" type="video/mp4">
+
+</video>
+
+    </div>
+
+    <div class="volver">
+        <a href="#">Volver al inicio</a>
+    </div>
+
+</section>
+
+</body>
+</html>
